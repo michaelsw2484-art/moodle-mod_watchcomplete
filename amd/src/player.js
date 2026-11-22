@@ -23,7 +23,7 @@ const MAX_RATE = 1.5; // Largest playback rate the tracker counts as real-time p
 const SLACK = 0.75; // Seconds of allowance for timer jitter.
 const SETTLE = 1; // Seconds to let a seek back take effect before sending the player back again.
 
-const BUILD = '0.1.4';
+const BUILD = '0.1.5';
 const loadedScripts = {};
 
 /**

@@ -111,6 +111,10 @@ Report bugs and request features at https://github.com/michaelsw2484-art/moodle-
 
 ## Changes
 
+### 0.1.5
+
+- Fixed: `amd/build/player.min.js` is now a properly minified build of `amd/src/player.js`, with its source map (`player.min.js.map`).
+
 ### 0.1.1
 
 - Fixed: video progress was not saved on Moodle versions that no longer provide the old global `external_api` class. The web service now extends `\core_external\external_api`.
